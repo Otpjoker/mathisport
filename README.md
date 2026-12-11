@@ -9,7 +9,7 @@ Ce projet est un portfolio web hébergé avec GitHub Pages dans le cadre de mon 
 - Formulaire de contact 
 
 ## 🔗 Lien du site
-https://otpjoker.github.io
+https://otpjoker.github.io/mathisport
 
 ## 🚀 Objectif
 Ce projet sert de site personnel / projet de fin d'étude qui contient tout mes projets.
